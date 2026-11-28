@@ -177,5 +177,4 @@ if file is not None:
             insight2.info(f"😊 Most Common Sentiment: {top_sentiment}")
             insight3.metric("🔴 Negative Complaints", f"{negative_percentage:.1f}%")
 
-    else:
-        st.info("📁 Please upload your customer complaint CSV file to continue.")
+    
