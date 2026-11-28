@@ -38,13 +38,9 @@ elif page == "📊 Complaint Analysis":
 
     st.header("📊 Complaint Analysis")
 
-    file = st.file_uploader(
-        "📁 Upload Customer Complaint CSV",
-        type=["csv"],
-        key="complaint_file"
-    )
+file = "customer_complaints.csv"
 
-    if file is not None:
+if file is not None:
 
         df = pd.read_csv(file)
 
