@@ -1,0 +1,9 @@
+Complaint_ID,Customer_Name,Category,Complaint,Sentiment,Status
+101,Amit,Delivery,Late delivery,Negative,Open
+102,Priya,Product,Damaged product,Negative,Open
+103,Rahul,Payment,Payment failed,Negative,Closed
+104,Neha,Support,Poor customer service,Positive,Open
+105,Sneha,Refund,Refund delay,Negative,Open
+106,Ajay,Delivery,Wrong delivery,Negative,Closed
+107,Pooja,Product,Product quality issue,Positive,Open
+108,Rohan,Delivery,Fast delivery,Negative,Closed
